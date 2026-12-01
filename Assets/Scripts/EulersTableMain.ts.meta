@@ -1,0 +1,62 @@
+- !<AssetImportMetadata/0ea8bede-d6af-4946-bcd8-ddea60d11fd4>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> ce4dd9c8-64bc-41da-8228-53b112814e85
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> ce4dd9c8-64bc-41da-8228-53b112814e85
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 445464fe-a782-4517-b831-c95a66fb3d76
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/445464fe-a782-4517-b831-c95a66fb3d76>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 44592ac8-a383-4841-9c39-f31b5ee9214f
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    ambienceVolume: false
+    boardDistanceCm: false
+    boardDropCm: false
+    boardRoot: false
+    boardScale: false
+    cameraObject: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - cameraObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      boardRoot: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      boardDistanceCm: !<float> 60.000000
+      boardDropCm: !<float> 26.000000
+      boardScale: 0.720000
+      ambienceVolume: 0.250000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input SceneObject cameraObject {"hint":"The camera (Camera Object). Used to place the board in front of the user at start."}'
+    - '// @input SceneObject boardRoot {"hint":"Authored anchor for the tabletop city. Repositioned in front of the user at start."}'
+    - '// @input float boardDistanceCm = 60 {"hint":"How far in front of the user the board appears (cm)."}'
+    - '// @input float boardDropCm = 26 {"hint":"How far below eye level the board appears (cm)."}'
+    - '// @input float boardScale = 0.72 {"hint":"Overall size of the tabletop city (1 = 54 cm wide)."}'
+    - '// @input float ambienceVolume = 0.25 {"hint":"Volume of the river ambience (0-1)."}'
